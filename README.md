@@ -69,7 +69,7 @@ me.say_hi()
 </tr>
 </table>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="divider.svg" width="100%" alt="" />
 
 ## 🛠️ Tech Stack
 
@@ -84,7 +84,7 @@ me.say_hi()
 
 </div>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="divider.svg" width="100%" alt="" />
 
 ## 🚀 Featured Projects
 
@@ -181,7 +181,7 @@ A web development project.
 </tr>
 </table>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="divider.svg" width="100%" alt="" />
 
 ## 🏆 Achievements
 
@@ -198,7 +198,7 @@ A web development project.
 
 </div>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="divider.svg" width="100%" alt="" />
 
 ## 📊 GitHub Statistics
 
@@ -221,7 +221,7 @@ A web development project.
 
 </div>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src=" /divider.svg" width="100%" alt="" />
 
 ## 🐍 Contribution Snake
 
@@ -236,7 +236,7 @@ A web development project.
 
 </div>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src=" /divider.svg" width="100%" alt="" />
 
 ## 🎄 Let's Connect
 
@@ -258,6 +258,6 @@ A web development project.
 
 <br/>
 
-<img src="./assets/footer.svg" width="100%" alt="Merry Christmas and Happy New Year" />
+<img src=" /footer.svg" width="100%" alt="Merry Christmas and Happy New Year" />
 
 </div>
