@@ -221,7 +221,7 @@ A web development project.
 
 </div>
 
-<img src=" /divider.svg" width="100%" alt="" />
+<img src=" divider.svg" width="100%" alt="" />
 
 ## 🐍 Contribution Snake
 
@@ -236,7 +236,7 @@ A web development project.
 
 </div>
 
-<img src=" /divider.svg" width="100%" alt="" />
+<img src=" divider.svg" width="100%" alt="" />
 
 ## 🎄 Let's Connect
 
@@ -258,6 +258,6 @@ A web development project.
 
 <br/>
 
-<img src=" /footer.svg" width="100%" alt="Merry Christmas and Happy New Year" />
+<img src=" footer.svg" width="100%" alt="Merry Christmas and Happy New Year" />
 
 </div>
