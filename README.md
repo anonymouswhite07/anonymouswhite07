@@ -1,7 +1,7 @@
 <!-- ═══════════════ ANIMATED CHRISTMAS HEADER (snowfall, sleigh, twinkling lights) ═══════════════ -->
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Jonathan S. - Building Ideas Into Reality" />
+<img src="header.svg" width="100%" alt="Jonathan S. - Building Ideas Into Reality" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=FFD700&center=true&vCenter=true&width=700&height=45&lines=%F0%9F%8E%84+Season's+Greetings%2C+Fellow+Developers!;%F0%9F%92%BB+Full-Stack+Developer;%F0%9F%A4%96+AI+%26+Automation+Enthusiast;%F0%9F%8F%86+Hackathon+Winner+%26+Builder;%E2%98%95+Turning+Coffee+Into+Code;%F0%9F%8E%81+Shipping+Features+Like+Presents" alt="Typing SVG" />
 
@@ -24,7 +24,7 @@
 
 </div>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="divider.svg" width="100%" alt="" />
 
 ## 🎅 About Me
 
